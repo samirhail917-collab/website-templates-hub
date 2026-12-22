@@ -1,0 +1,18 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Samir Hail — 10 Website Templates</title>
+<style>body{margin:0;font-family:system-ui,Arial;background:#0b1020;color:#eef2ff}main{max-width:1000px;margin:auto;padding:32px 18px}h1{font-size:34px;margin:0 0 8px}p{color:#aebadd}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:22px}.card{background:#151c33;border:1px solid #26335c;border-radius:16px;padding:18px}.card h2{font-size:19px;margin:0 0 6px}.card p{font-size:14px;min-height:38px}a.btn{display:inline-block;background:#20c9a6;color:#06231c;font-weight:700;padding:9px 14px;border-radius:999px;text-decoration:none;margin-right:8px}a.repo{color:#9fc1ff;font-size:14px}</style></head>
+<body><main><h1>10 Website Templates by Samir Hail</h1><p>Free, open-source (MIT). Every demo below is live — tap Open demo to see it. Forms are front-end demos; connect a real email/booking service before launch.</p>
+<div class="grid" id="g"></div></main>
+<script>
+const items=[
+["Architecture Studio","Atelier North — project filters","architecture-studio-template"],
+["Interior Design","Haven & Hue — style finder quiz","interior-design-template"],
+["Photography Studio","Lens & Light — gallery + lightbox","photography-studio-template"],
+["Wedding Planner","Ever After — countdown + budget sliders","wedding-planner-template"],
+["SaaS Landing","Flowbase — pricing toggle + dashboard","saas-landing-template"],
+["Online Course","SkillSpring — course search + filters","online-course-template"],
+["Charity / Nonprofit","Bright Futures — donation picker","charity-nonprofit-template"],
+["Barber / Salon","Crown & Blade — live open/closed badge","barber-salon-template"],
+["Pet Care","Paws & Co. — price estimator","pet-care-template"],
+["Florist Shop","Bloom & Stem — filters + working basket","florist-shop-template"]];
+document.getElementById('g').innerHTML=items.map(([t,d,n])=>`<div class="card"><h2>${t}</h2><p>${d}</p><a class="btn" href="https://samirhail917-collab.github.io/${n}/">Open demo</a><a class="repo" href="https://github.com/samirhail917-collab/${n}">GitHub repo</a></div>`).join('');
+</script></body></html>
